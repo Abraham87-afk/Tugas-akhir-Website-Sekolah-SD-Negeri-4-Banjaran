@@ -1,0 +1,55 @@
+/* ===== GLOBAL STYLES ===== */
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f9fafb;
+}
+
+/* ===== GRADIENTS ===== */
+.gradient-blue-orange {
+    background: linear-gradient(135deg, #1E40AF 0%, #FB923C 100%);
+}
+
+.nav-active {
+    border-bottom: 3px solid #FB923C;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    background: linear-gradient(rgba(30, 64, 175, 0.7), rgba(251, 146, 60, 0.7)), url('https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=1200&h=600&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* 
+===== INSTRUKSI MENGGANTI BACKGROUND HERO =====
+Untuk mengganti gambar di bagian awal (hero section), ubah URL di bawah ini:
+
+Dari: url('https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=1200&h=600&fit=crop')
+Menjadi: url('YOUR_IMAGE_URL_HERE')
+
+Contoh: url('https://example.com/gambar-sekolah-saya.jpg')
+
+Atau jika menggunakan file lokal: url('./gambar-sekolah.jpg')
+Pastikan file gambar ada di folder yang sama dengan HTML file.
+*/
+
+/* ===== ANIMASI SCROLL ===== */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scroll-animate {
+    opacity: 0;
+    animation: slideInUp 0.6s ease-out forwards;
+}
